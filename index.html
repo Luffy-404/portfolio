@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+     <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <title>Portfolio Website</title>
+     <link rel="stylesheet" href="style.css">
+     <link rel="preconnect" href="https://fonts.googleapis.com">
+     <link href="https://fonts.googleapis.com/css2?family=Comic+Neue:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&family=Courgette&family=Patrick+Hand&display=swap" rel="stylesheet">
+     <link rel="stylesheet"href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
+     <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+<body>
+
+<!--Nav area-->
+<nav class="navbar flex">
+    <ul class="flex">
+      
+      <li><a href="#about">About</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#contact">Hire Me </a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero">
+  <h1 class="intro-title">Hey World, I'm Prince</h1>
+<div class="underline"></div>  
+<img src="propic.jpg" alt="Profile Picture">
+</section>
+
+
+<!-- About Section -->
+  <header>
+    <main>
+      <section id="about" class="about-sec">
+       <p class="about-text">I am a passionate web developer with a keen interest in creating dynamic and responsive web applications.
+    I enjoy problem-solving and continuously learning new technologies to enhance my skills.My journey in web development has equipped me with a diverse skill set,
+    enabling me to tackle various challenges in the tech world.</p>
+  </section>
+
+    <!--PROJECT AREA-->
+ <section id="projects" class="projects-sec">
+  <div class="section-header">
+    <h2 class="section-title">Projects</h2>
+    <div class="underline"></div>
+  </div>
+
+  <div class="projects-grid">
+    <!-- Project 1 -->
+    <div class="project-card">
+      <img src="newshub.png" alt="newshub">
+      <h3>NEWSHUB</h3>
+      <p>A simple news app made using Node+Express JS </p>
+      <a href="https://newshub-one5.onrender.com/" target="_blank">Live Demo</a>
+    </div>
+
+    <!-- Project 2 -->
+    <div class="project-card">
+      <img src="studentmg.png" alt="">
+      <h3>Student Manager</h3>
+      <p>A simple JSON-based CRUD app using PHP</p>
+      <a href="https://phpdev.byethost12.com/student_register/" target="_blank">Live Demo</a>
+    </div>
+</div>
+
+  <div class="more-projects">
+    <a href="https://github.com/Luffy-404/" target="_blank">View More Projects →</a>
+  </div>
+</section>
+  <!--SKILLS AREA-->
+<section id="skills" class="skills-sec">
+       <div class="section-header">
+     <h2 class="section-title">Skills</h2>
+  <div class="underline"></div>
+</div>
+      <div class="skills-grid">
+          <div class="skill-item">
+            <i class="fa-brands fa-html5"></i>
+              <span>HTML</span>
+    </div>
+          <div class="skill-item">
+            <i class="fa-brands fa-css3-alt"></i>
+                <span>CSS</span>
+    </div>
+          <div class="skill-item">
+            <i class="fab fa-js-square"></i>
+              <span>JavaScript</span>
+    </div>
+         <div class="skill-item">
+            <i class="fab fa-node"></i>
+              <span>Node.js</span>
+    </div>
+           <div class="skill-item">
+             <i class="fab fa-git-alt"></i>
+               <span>Git</span>
+        </div>
+        
+             <div class="skill-item">
+               <i class="fa-brands fa-php"></i>
+                 <span>PHP</span>
+        </div>
+            <div class="skill-item">
+              <img src="1.png">
+                  <span>Tailwind</span>
+        </div>
+   </div>
+</div>
+</section>
+      <section id="contact">
+           <div class="contact-header">
+          <h2 class="contact-title">Leave a Message!</h2> 
+          <div class="underline"></div>
+      </div>
+  </section>
+  </main>
+  </header>  
+<footer class="footer">
+    <div class="footer-content">
+        <p>&copy; <span id="year"></span> Made with ❤︎ All rights reserved.</p>
+          <div class="social-icons">
+          <a href="https://github.com/Luffy-404" target="_blank">
+            <i class="fab fa-github"></i></a>
+            <a href="https://mail.google.com/mail/?view=cm&fs=1&to=preetomdas12345@gmail.com" target="_blank" class="email-button">            
+            <i class="fa-solid fa-envelope"></i></a>
+            </div>
+          </div>
+</footer>
+<script src="main.js"></script>
+</body>
+</html>
